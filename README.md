@@ -279,14 +279,13 @@ Open `SocialMedia_Advertising_campaign.ipynb` and run all cells.
 
 <div align="center">
 
-**If you find this project useful, consider giving the repository a ⭐**
-
 </div>
 
 ---
 
 ## 🖼️ Project Preview
 
-<p align="center">
-  <img src="SMA_overview.png" alt="Social Media Advertising Campaign Analysis — introduction, dataset scale and project objectives" width="90%">
-</p>
+![Project Preview](SMA_overview.png)
+
+**If you find this project useful, consider giving the repository a ⭐**
+
