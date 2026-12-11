@@ -16,13 +16,6 @@
 
 ---
 
-## 🖼️ Project Overview
-
-<!-- Project overview image -->
-<p align="center">
-  <img src="SMA_overview.png" alt="Social Media Advertising Campaign Analysis — introduction, dataset scale and project objectives" width="90%">
-</p>
-
 ## 🎯 Project Objective
 
 This project analyzes social media advertising campaign data to understand campaign performance, identify the factors associated with return on investment (ROI), segment campaigns into performance profiles, and evaluate whether conversion rates can be reliably predicted from the available campaign attributes.
@@ -289,3 +282,11 @@ Open `SocialMedia_Advertising_campaign.ipynb` and run all cells.
 **If you find this project useful, consider giving the repository a ⭐**
 
 </div>
+
+---
+
+## 🖼️ Project Preview
+
+<p align="center">
+  <img src="SMA_overview.png" alt="Social Media Advertising Campaign Analysis — introduction, dataset scale and project objectives" width="90%">
+</p>
