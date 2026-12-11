@@ -221,7 +221,6 @@ Social_Media_Advertising_Campaign_Analysis/
 ├── dataset/
 │   ├── socialmedia1.xlsx
 │   ├── socialmedia2.xlsx
-│   └── hj
 │
 ├── SMA_overview.png
 ├── SocialMedia_Advertising_campaign.ipynb
