@@ -18,9 +18,9 @@
 
 ## 🖼️ Project Overview
 
-<!-- Add the overview image to an `assets` folder in this repository. -->
+<!-- Project overview image -->
 <p align="center">
-  <img src="assets/SMA_overview.webp" alt="Social Media Advertising Campaign Analysis project overview" width="90%">
+  <img src="SMA_overview.png" alt="Social Media Advertising Campaign Analysis — introduction, dataset scale and project objectives" width="90%">
 </p>
 
 ## 🎯 Project Objective
