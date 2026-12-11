@@ -216,18 +216,28 @@ The real-label result is not better than the shuffled-label results. This provid
 ## 📂 Repository Structure
 
 ```text
-Social-Media-Advertising-Campaign-Analysis/
+Social_Media_Advertising_Campaign_Analysis/
 │
-├── assets/
-│   └── SMA_overview.webp
+├── dataset/
+│   ├── socialmedia1.xlsx
+│   ├── socialmedia2.xlsx
+│   └── hj
 │
+├── SMA_overview.png
 ├── SocialMedia_Advertising_campaign.ipynb
 ├── SocialMedia_Advertising_pptx.pptx
-├── Socialmedia.csv
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
-The `assets/SMA_overview.webp` image is used in the README. Add the overview image to an `assets` folder in the repository. The dataset file is required to rerun the notebook; include it in the repository only if you have permission to redistribute it.
+### Repository Contents
+
+- **`dataset/`** – Contains the two Excel dataset files: `socialmedia1.xlsx` and `socialmedia2.xlsx`.
+- **`SMA_overview.png`** – Project preview image displayed at the end of this README.
+- **`SocialMedia_Advertising_campaign.ipynb`** – Jupyter Notebook containing data cleaning, exploratory analysis, statistical testing, ROI analysis, campaign segmentation, predictive modelling, and evaluation.
+- **`SocialMedia_Advertising_pptx.pptx`** – Project presentation.
+- **`README.md`** – Project documentation.
+- **`LICENSE`** – Repository license.
 
 ## ▶️ How to Run the Project
 
