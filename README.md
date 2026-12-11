@@ -279,8 +279,6 @@ Open `SocialMedia_Advertising_campaign.ipynb` and run all cells.
 
 <div align="center">
 
-</div>
-
 ---
 
 ## 🖼️ Project Preview
